@@ -15,6 +15,11 @@ def sigmoid_function(value: float, deriv: bool = False) -> float:
         return value * (1 - value)
     return 1 / (1 + math.exp(-value))
 
+# comments about the sigmoid function
+# The sigmoid function is a mathematical function that produces an "S"-shaped curve.
+# It is commonly used in machine learning and neural networks as an activation function.
+# The sigmoid function takes a real-valued input and maps it to a value between 0 and 1.
+# This property makes it useful for modeling probabilities and binary classification problems.  
 
 # Initial Value
 INITIAL_VALUE = 0.02
